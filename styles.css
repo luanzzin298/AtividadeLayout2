@@ -1,0 +1,40 @@
+body {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.container {
+  width: 1500px;
+  background-color: black;
+  height: 500px;
+  width: 2000px;
+}
+.row {
+    display: flex;
+    gap: 20px; 
+    margin-bottom: 20px; 
+}
+.row.extra-space {
+    margin-bottom: 50px;  
+}
+.box {
+    height: 50px;     
+    flex: 1;             
+    border: 2px solid;
+    box-sizing: border-box;
+}
+.ciano {
+    border-color: #00ffff;
+}
+.laranja {
+    border-color: orange;
+}
+.rosa {
+    border-color: purple;
+}
+   
+
+
